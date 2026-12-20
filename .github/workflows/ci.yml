@@ -70,7 +70,7 @@ jobs:
       # Pin R and the package snapshot so the cross-tool environment is
       # reproducible (a floating R release or CRAN HEAD can't silently drift CI).
       - name: Set up R
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2.14.0
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2.14.1
         with:
           r-version: "4.4.2"
           use-public-rspm: true
@@ -97,7 +97,7 @@ jobs:
         with:
           enable-cache: true
       - name: Set up R
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2.14.0
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2.14.1
         with:
           r-version: "4.4.2"
           use-public-rspm: true
